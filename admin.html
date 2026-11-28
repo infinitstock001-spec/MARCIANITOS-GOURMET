@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel de puntos | Marcianitos Gourmet</title>
+  <meta name="theme-color" content="#0a0618">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230a0618'/%3E%3Cellipse cx='32' cy='36' rx='17' ry='19' fill='%23b8ff5c'/%3E%3Ccircle cx='26' cy='32' r='4' fill='%230a0618'/%3E%3Ccircle cx='38' cy='32' r='4' fill='%230a0618'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="admin.css">
+  <script src="config.js" defer></script>
+  <script src="admin.js" defer></script>
+</head>
+<body class="admin-body">
+  <div class="bg-orbs" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Ir a la tienda">
+      <span class="brand-mark" aria-hidden="true">👽</span>
+      <span class="brand-name">Marcianitos <b>Gourmet</b></span>
+    </a>
+    <nav class="nav" aria-label="Navegación del panel">
+      <a href="/">🛸 Ir a la tienda</a>
+      <a href="/admin.html">Panel de puntos</a>
+    </nav>
+  </header>
+
+  <main class="admin-main">
+    <section class="admin-card login-card" id="loginView">
+      <span class="kicker">Acceso interno</span>
+      <h1>Panel de puntos 👽</h1>
+      <p class="muted">Ingresá el PIN para ver el puntaje de cada jugador y sus compras registradas.</p>
+      <form id="loginForm" class="login-form">
+        <label class="sr-only" for="pinInput">PIN del panel</label>
+        <input id="pinInput" type="password" inputmode="numeric" autocomplete="current-password" placeholder="PIN" required>
+        <button class="btn btn-primary" type="submit">Entrar 🚀</button>
+      </form>
+      <p class="login-error" id="loginError" role="alert" hidden></p>
+      <small class="muted">Si abriste este archivo con doble clic, necesitás iniciar el servidor con <code>INICIAR.bat</code>.</small>
+    </section>
+
+    <section id="dashView" hidden>
+      <div class="admin-head">
+        <div>
+          <span class="kicker">Equipo Marcianitos</span>
+          <h1>Puntos de la tripulación 🎮</h1>
+          <p class="muted" id="lastUpdate">Cargando datos...</p>
+        </div>
+        <div class="admin-actions">
+          <button class="btn btn-ghost" id="refreshBtn" type="button">🔄 Actualizar</button>
+          <button class="btn btn-ghost" id="exportBtn" type="button">⬇ Exportar CSV</button>
+          <button class="btn btn-ghost" id="logoutBtn" type="button">Salir</button>
+        </div>
+      </div>
+
+      <div class="kpis" id="kpis"></div>
+
+      <div class="admin-toolbar">
+        <label>
+          <span class="sr-only">Buscar jugador</span>
+          <input id="searchInput" type="search" placeholder="Buscar por nombre, ID o código de pedido" autocomplete="off">
+        </label>
+        <label>
+          <span class="sr-only">Ordenar</span>
+          <select id="sortSelect">
+            <option value="points">Más puntos primero</option>
+            <option value="recent">Más recientes primero</option>
+            <option value="name">Por nombre</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="table-wrap">
+        <table class="admin-table">
+          <thead>
+            <tr><th>Jugador</th><th>ID</th><th>Puntos</th><th>Nivel</th><th>Compras</th><th>Última compra</th></tr>
+          </thead>
+          <tbody id="playersBody"></tbody>
+        </table>
+        <p class="empty" id="adminEmpty" hidden>Todavía no hay jugadores registrados.</p>
+      </div>
+      <p class="admin-note">Los puntos se guardan en <code>data/points.json</code> cada vez que un cliente confirma su pedido con “Ya lo envié, sumar punto”.</p>
+    </section>
+  </main>
+</body>
+</html>

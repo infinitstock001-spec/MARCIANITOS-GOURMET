@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marcianitos Gourmet | Frappés, marcianitos y 1 punto por compra</title>
+  <meta name="description" content="Frappés y marcianitos gourmet hechos con amor en Fray Luis Beltrán, Mendoza. Pedí por WhatsApp, sumá 1 punto por compra y ganá premios.">
+  <meta name="theme-color" content="#0a0618">
+  <meta property="og:title" content="Marcianitos Gourmet 🛸">
+  <meta property="og:description" content="Licuados frescos y marcianitos gourmet. Pedí por WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="imagenes/sabores.jpeg">
+  <meta property="og:image:width" content="731">
+  <meta property="og:image:height" content="1280">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230a0618'/%3E%3Cellipse cx='32' cy='36' rx='17' ry='19' fill='%23b8ff5c'/%3E%3Ccircle cx='26' cy='32' r='4' fill='%230a0618'/%3E%3Ccircle cx='38' cy='32' r='4' fill='%230a0618'/%3E%3Cpath d='M26 44q6 6 12 0' stroke='%230a0618' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FoodEstablishment",
+      "name": "Marcianitos Gourmet",
+      "description": "Licuados frappé y marcianitos gourmet hechos con amor por el equipo. Pedí por WhatsApp y sumá 1 punto por compra.",
+      "image": "imagenes/sabores.jpeg",
+      "telephone": "+5492613372398",
+      "areaServed": "Fray Luis Beltrán, Mendoza, Argentina",
+      "servesCuisine": "Licuados y postres argentinos",
+      "priceRange": "$$",
+      "menu": "#productos",
+      "openingHours": "Mo-Su 00:00-23:59"
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿A qué zona entreguen?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Estamos en Fray Luis Beltrán, Mendoza. Escribinos con tu dirección y te confirmamos por WhatsApp." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿A qué hora puedo pedir?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Recibimos pedidos todo el día. Si querés coordinar un horario especial, también nos podés escribir." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo pago?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Podés pagar por MercadoPago o transferencia al alias facundo501. Si preferís link de pago, lo pedís desde la web y te lo pasamos por WhatsApp." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta cada licuado?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Son seis: Banana Split, Oreo, Chocolate, Frutilla, Banana y Café. Todos salen $2.800. Los marcianitos cremosos salen $1.500 y los de agua, $1.000." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo funcionan los puntos?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Poné tu nombre en la sección Juego. Al enviar el pedido por WhatsApp, apretá 'Ya lo envié, sumar punto' y se acredita 1 punto por compra." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo combinar sabores en un solo pedido?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sí. Sumá al carrito todos los licuados y marcianitos que quieras: todo va junto en un mismo mensaje." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo repetir el mismo pedido y sumar otro punto?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sí. Cada pedido tiene un código nuevo y cada compra confirmada suma 1 punto, aunque elijas siempre lo mismo." }
+        }
+      ]
+    }
+  </script>
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+</head>
+<body>
+  <div class="bg-orbs" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Marcianitos Gourmet, ir al inicio">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M24 6c0 5-3 7-6 10" stroke="#b8ff5c" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <circle cx="17" cy="15" r="3.5" fill="#ff4d9d"/>
+        <ellipse cx="24" cy="28" rx="15" ry="14" fill="#b8ff5c"/>
+        <ellipse cx="19" cy="26" rx="3.5" ry="5" fill="#0a0618" transform="rotate(-15 19 26)"/>
+        <ellipse cx="29" cy="26" rx="3.5" ry="5" fill="#0a0618" transform="rotate(15 29 26)"/>
+        <path d="M19 34q5 5 10 0" stroke="#0a0618" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-name">Marcianitos <b>Gourmet</b></span>
+    </a>
+
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="#productos">Productos</a>
+      <a href="#juego">Juego</a>
+      <a href="#como">Cómo pedir</a>
+      <a href="#delivery">Delivery y pago</a>
+      <a href="#faq">Preguntas</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="header-wa" data-wa="hola" href="#"><span aria-hidden="true">💬</span><span>WhatsApp</span></a>
+      <button class="icon-btn cart-button" data-open-cart aria-label="Abrir carrito">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/>
+          <path d="M2 3h3l2.4 12.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.6L21 7H6"/>
+        </svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <div class="hero-badges">
+          <span class="eyebrow">🛸 <span data-zone></span> · Pedidos <span data-hours></span></span>
+          <span class="eyebrow eyebrow-new">NUEVO · Frappé de café ☕</span>
+        </div>
+        <h1>Un vuelo de sabor <em>directo a tu puerta.</em></h1>
+        <p class="lead">Licuados frappé y marcianitos gourmet <strong data-made>hechos con amor</strong>. Elegí tu sabor, armá el pedido y te lo confirmamos por WhatsApp. <strong>Cada compra suma 1 punto</strong> para el juego.</p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#productos">Explorar sabores <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#juego">Ver el juego <span aria-hidden="true">🎮</span></a>
+          <a class="btn btn-ghost" data-wa="hola" href="#">Escribinos <span aria-hidden="true">💬</span></a>
+        </div>
+
+        <ul class="hero-perks">
+          <li><span aria-hidden="true">🚚</span> Delivery en <span data-zone></span></li>
+          <li><span aria-hidden="true">⏰</span> Pedidos <span data-hours></span></li>
+          <li><span aria-hidden="true">💜</span> Atención directa con <span data-team>el equipo</span></li>
+        </ul>
+      </div>
+
+      <div class="hero-art">
+        <div class="hero-orb">
+          <svg class="hero-alien" viewBox="0 0 420 420" role="img" aria-label="Marcianito sosteniendo un licuado">
+            <defs>
+              <linearGradient id="alienGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#dcff8f"/><stop offset="1" stop-color="#7ee06a"/>
+              </linearGradient>
+              <linearGradient id="cupGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#ff8ac2"/><stop offset="1" stop-color="#ff4d9d"/>
+              </linearGradient>
+            </defs>
+            <g opacity=".6" fill="#fff">
+              <circle cx="70" cy="90" r="2"/><circle cx="350" cy="120" r="3"/>
+              <circle cx="300" cy="60" r="2"/><circle cx="95" cy="300" r="2.5"/><circle cx="330" cy="320" r="2"/>
+            </g>
+            <path d="M210 92c-2-24-14-36-26-46" stroke="#9bff6b" stroke-width="7" fill="none" stroke-linecap="round"/>
+            <circle cx="182" cy="43" r="11" fill="#ff4d9d"/>
+            <ellipse cx="210" cy="185" rx="88" ry="98" fill="url(#alienGrad)"/>
+            <ellipse cx="178" cy="170" rx="16" ry="24" fill="#0a0618" transform="rotate(-12 178 170)"/>
+            <ellipse cx="242" cy="170" rx="16" ry="24" fill="#0a0618" transform="rotate(12 242 170)"/>
+            <circle cx="183" cy="164" r="5" fill="#fff"/><circle cx="247" cy="164" r="5" fill="#fff"/>
+            <path d="M180 215q30 28 60 0" stroke="#0a0618" stroke-width="6" fill="none" stroke-linecap="round"/>
+            <circle cx="160" cy="205" r="8" fill="#ff8ac2" opacity=".65"/><circle cx="260" cy="205" r="8" fill="#ff8ac2" opacity=".65"/>
+            <path d="M150 268h120l-12 96c-2 16-16 28-32 28h-32c-16 0-30-12-32-28z" fill="#7c4dff" opacity=".92"/>
+            <path d="M150 280l-42 22" stroke="#9bff6b" stroke-width="18" stroke-linecap="round"/>
+            <path d="M270 280l42 22" stroke="#9bff6b" stroke-width="18" stroke-linecap="round"/>
+            <g transform="translate(292 250) rotate(8)">
+              <path d="M0 0h46l-6 78c-1 10-9 17-19 17h-2c-10 0-18-7-19-17z" fill="url(#cupGrad)"/>
+              <path d="M2 10h42" stroke="#fff" stroke-width="3" opacity=".7"/>
+              <path d="M12 -34c0 12-8 18-8 30" stroke="#54d7ff" stroke-width="6" fill="none" stroke-linecap="round"/>
+              <path d="M30 -28c0 12-8 18-8 30" stroke="#54d7ff" stroke-width="6" fill="none" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </div>
+        <div class="float-card card-crema">
+          <small>Marcianito crema</small><strong data-price="crema">$ 1.500</strong>
+        </div>
+        <div class="float-card card-agua">
+          <small>Marcianito agua</small><strong data-price="agua">$ 1.000</strong>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>LICUADOS <b data-price="licuado">$ 2.800</b> 🥤</span><span>•</span><span>MARCIANITOS GOURMET 🛸</span><span>•</span>
+        <span>CREMOSOS <b data-price="crema">$ 1.500</b></span><span>•</span><span>AGUA <b data-price="agua">$ 1.000</b></span><span>•</span>
+        <span>1 PUNTO POR COMPRA 🎮</span><span>•</span><span>NUEVO: FRAPPÉ DE CAFÉ ☕</span><span>•</span>
+        <span>MANTECOL Y UVA YA SON CREMOSOS 🍫</span><span>•</span>
+        <span>LICUADOS <b data-price="licuado">$ 2.800</b> 🥤</span><span>•</span><span>MARCIANITOS GOURMET 🛸</span><span>•</span>
+        <span>CREMOSOS <b data-price="crema">$ 1.500</b></span><span>•</span><span>AGUA <b data-price="agua">$ 1.000</b></span><span>•</span>
+        <span>1 PUNTO POR COMPRA 🎮</span><span>•</span><span>NUEVO: FRAPPÉ DE CAFÉ ☕</span><span>•</span>
+        <span>MANTECOL Y UVA YA SON CREMOSOS 🍫</span><span>•</span>
+      </div>
+    </div>
+
+    <section class="section" id="productos">
+      <div class="section-head">
+        <span class="kicker">01 / La carta</span>
+        <h2>Elegí tu misión 🍓</h2>
+        <p>Seis licuados frappé a <strong>$2.800</strong> —Banana Split, Oreo, Chocolate, Frutilla, Banana y Café— y marcianitos gourmet cremosos o de agua. Cada pedido te da un punto para el juego.</p>
+      </div>
+
+      <div class="subhead">
+        <h3>Licuados <span class="subprice">$2.800 c/u</span></h3>
+        <a data-wa="sabores" href="#">¿Sabores del día? Consultanos <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="product-grid" id="licuadosGrid"></div>
+
+      <div class="subhead subhead-marcianitos">
+        <h3>Marcianitos cremosos <span class="subprice">$1.500 c/u</span></h3>
+        <span class="pill">Cremosos y gourmet</span>
+      </div>
+      <div class="product-grid" id="cremaGrid"></div>
+
+      <div class="subhead subhead-marcianitos">
+        <h3>Marcianitos de agua <span class="subprice">$1.000 c/u</span></h3>
+        <span class="pill">Ligeros y frescos</span>
+      </div>
+      <div class="product-grid" id="aguaGrid"></div>
+    </section>
+
+    <section class="section section-alt" id="cartilla">
+      <div class="section-head">
+        <span class="kicker">Carta original</span>
+        <h2>Así se ve nuestra cartilla 🛸</h2>
+        <p>La cartilla de siempre, hecha con cariño. Los sabores vigentes están arriba, en “Elegí tu misión”. Tocá cualquier imagen para verla grande.</p>
+      </div>
+      <div class="gallery">
+        <a class="gallery-item" href="imagenes/sabores.jpeg" target="_blank" rel="noopener" data-image-link="menu" aria-label="Abrir cartilla de sabores en grande">
+          <img src="imagenes/sabores.jpeg" data-image="menu" alt="Carta de sabores de marcianitos de agua y crema" loading="lazy" width="731" height="1280">
+          <span class="gallery-label">Sabores 🍋🍓🍪</span>
+        </a>
+        <a class="gallery-item" href="imagenes/flayer.jpeg" target="_blank" rel="noopener" data-image-link="flyer" aria-label="Abrir flyer en grande">
+          <img src="imagenes/flayer.jpeg" data-image="flyer" alt="Flyer de Marcianitos Gourmet" loading="lazy" width="960" height="1280">
+          <span class="gallery-label">Nuestro flyer 🚀</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="juego">
+      <div class="section-head">
+        <span class="kicker">02 / El juego</span>
+        <h2>Cada compra, un punto 🎮</h2>
+        <p>Entrá al equipo marciano, sumá puntos con tus pedidos y desbloqueá premios. La regla es simple: <strong>1 compra = 1 punto</strong>.</p>
+      </div>
+
+      <div class="game-layout">
+        <article class="player-card" id="playerCard">
+          <div class="player-head">
+            <span class="player-avatar" id="playerAvatar">👽</span>
+            <div class="player-info">
+              <span class="player-level" id="playerLevel">Cadete cósmico</span>
+              <h3 id="playerName">Jugador marciano</h3>
+              <small id="playerId">Tu ID: —</small>
+              <small class="sync-status" id="syncStatus">Puntos guardados en este dispositivo</small>
+            </div>
+            <div class="points-bubble"><strong id="playerPoints">0</strong><span>puntos</span></div>
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-label"><span id="progressText">Seguí sumando puntos</span><span id="progressPct">0%</span></div>
+            <div class="progress"><span id="progressBar"></span></div>
+          </div>
+          <p class="next-reward" id="nextReward">🎁 Primer premio: sorpresa del equipo</p>
+          <div class="streak-box"><span>🔥 Racha</span><strong id="playerStreak">0 días seguidos</strong></div>
+          <div class="player-actions">
+            <button class="btn btn-ghost" id="copyId" type="button">Copiar ID</button>
+            <button class="btn btn-ghost" id="resetPlayer" type="button">Cambiar nombre</button>
+            <a class="btn btn-ghost" data-wa="puntos" href="#">Consultar mis puntos 💬</a>
+          </div>
+        </article>
+
+        <article class="signup-card" id="signupCard">
+          <span class="signup-emoji">🛸</span>
+          <h3>Entrá al equipo marciano</h3>
+          <p>Poné tu nombre y empezá a acumular puntos con cada pedido. Sin registro ni contraseña.</p>
+          <form id="playerForm" class="signup-form">
+            <label class="sr-only" for="playerNameInput">Tu nombre</label>
+            <input id="playerNameInput" name="playerName" type="text" maxlength="24" placeholder="Tu nombre" autocomplete="nickname" required>
+            <button class="btn btn-primary" type="submit">Empezar a jugar 🚀</button>
+          </form>
+          <small>Tus puntos se guardan en este dispositivo. Si cambiás de celular, escribinos por WhatsApp con tu ID.</small>
+        </article>
+      </div>
+
+      <div class="game-extras">
+        <article class="mission-card">
+          <span class="kicker">Misión del día</span>
+          <h3 id="missionText">Misión rotativa</h3>
+          <p id="missionHint">Sumá lo que pide la misión al carrito y se marca como cumplida.</p>
+          <span class="mission-status" id="missionStatus">Pendiente</span>
+        </article>
+
+        <article class="collection-card">
+          <span class="kicker">Colección</span>
+          <h3>Desbloqueá tu tripulación</h3>
+          <div class="collection-grid" id="collectionGrid"></div>
+        </article>
+      </div>
+
+      <div class="history-card">
+        <div class="history-head"><h3>Mis pedidos con puntos</h3><span>1 compra = 1 punto</span></div>
+        <div id="historyList" class="history-list"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="como">
+      <div class="section-head">
+        <span class="kicker">03 / Cómo funciona</span>
+        <h2>Tres pasos y ya 🛸</h2>
+        <p>Comprar no debería ser complicado. Por eso dejamos todo listo para que confirmes en segundos.</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <span class="step-num">PASO 01</span>
+          <h3>Elegí tus favoritos</h3>
+          <p>Sumá licuados y marcianitos al carrito. Podés combinar todos los que quieras.</p>
+        </article>
+        <article class="step">
+          <span class="step-num">PASO 02</span>
+          <h3>Confirmamos por WhatsApp</h3>
+          <p>El botón final arma el mensaje con tu pedido, tu zona y tu código de jugador. Solo tenés que enviarlo.</p>
+        </article>
+        <article class="step">
+          <span class="step-num">PASO 03</span>
+          <h3>Pagás, sumás puntos y te llega</h3>
+          <p>Cada pedido confirmado suma 1 punto a tu cuenta marciana. Te pasamos la forma de pago y coordinamos la entrega.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="delivery">
+      <div class="section-head">
+        <span class="kicker">04 / Entrega y pago</span>
+        <h2>Cerca tuyo, siempre 🚚</h2>
+        <p>Estamos en Fray Luis Beltrán, Mendoza, y pedimos <strong data-hours></strong>. Si tenés dudas, nos escribís y vemos cómo llegar.</p>
+      </div>
+      <div class="info-grid">
+        <article class="info-card">
+          <span class="info-icon" aria-hidden="true">🚚</span>
+          <h3>Delivery</h3>
+          <p>Entregamos en <strong data-zone></strong>. Consultanos por WhatsApp si tu dirección está dentro de la zona.</p>
+          <p class="muted">Pedidos <strong data-hours></strong>. Sin vueltas, sin formularios raros.</p>
+          <a class="btn btn-ghost" data-wa="delivery" href="#">Consultar mi zona <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="info-card">
+          <span class="info-icon" aria-hidden="true">💳</span>
+          <h3>Pago fácil</h3>
+          <p>Pagá con MercadoPago o transferencia usando nuestro alias. Copialo y listo:</p>
+          <div class="alias-box">
+            <code data-alias>facundo501.</code>
+            <button class="copy-btn" id="copyAlias" type="button">Copiar</button>
+          </div>
+          <button class="btn btn-primary" id="payBtn" type="button">Solicitar link de pago</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="faq">
+      <div class="section-head">
+        <span class="kicker">05 / Preguntas frecuentes</span>
+        <h2>Lo que quieras saber 💬</h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>¿A qué zona entreguen?</summary>
+          <p>Estamos en <span data-zone></span>. Escribinos con tu dirección y te confirmamos por WhatsApp.</p>
+        </details>
+        <details>
+          <summary>¿A qué hora puedo pedir?</summary>
+          <p>Recibimos pedidos <span data-hours></span>. Si querés coordinar un horario especial, también nos podés escribir.</p>
+        </details>
+        <details>
+          <summary>¿Cómo pago?</summary>
+          <p>Podés pagar por MercadoPago o transferencia al alias <strong data-alias>facundo501.</strong>. Si preferís link de pago, lo pedís desde el botón de arriba y te lo pasamos por WhatsApp.</p>
+        </details>
+        <details>
+          <summary>¿Cuánto cuesta cada licuado?</summary>
+          <p>Son seis: <strong>Banana Split, Oreo, Chocolate, Frutilla, Banana y Café</strong>. Todos salen <strong>$2.800</strong>. Los marcianitos cremosos salen $1.500 y los de agua, $1.000.</p>
+        </details>
+        <details>
+          <summary>¿Cómo funcionan los puntos?</summary>
+          <p>Poné tu nombre en la sección Juego. Al finalizar, abrimos WhatsApp con tu pedido; cuando lo envíes, apretá <strong>"Ya lo envié, sumar punto"</strong> y se acredita 1 punto. Con los puntos subís de nivel, desbloqueás personajes y llegás a los premios.</p>
+        </details>
+        <details>
+          <summary>¿Puedo combinar sabores en un solo pedido?</summary>
+          <p>Sí. Sumá al carrito todos los licuados y marcianitos que quieras: todo va junto en un mismo mensaje y el equipo te lo confirma por WhatsApp.</p>
+        </details>
+        <details>
+          <summary>¿Puedo repetir el mismo pedido y sumar otro punto?</summary>
+          <p>Sí. Cada pedido tiene un código nuevo y <strong>cada compra confirmada suma 1 punto</strong>, aunque elijas siempre lo mismo.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <span class="kicker">¿Listo para pedir?</span>
+      <h2>Tu próximo antojo está a un clic 👽</h2>
+      <p>Elegí tus marcianitos, sumá un licuado y mandá el pedido. Nosotros nos encargamos del resto.</p>
+      <a class="btn btn-primary" data-wa="hola" href="#">Armar pedido por WhatsApp <span aria-hidden="true">💬</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year">2026</span> <strong data-store-name>Marcianitos Gourmet</strong> · <span data-team>el equipo</span></span>
+    <span>Hecho con amor, 🛸 y fruta fresca en <span data-zone></span></span>
+    <a data-wa="hola" href="#">WhatsApp: <span data-whatsapp-display></span></a>
+  </footer>
+
+  <button class="back-top" id="backTop" type="button" aria-label="Volver arriba">↑</button>
+  <a class="whatsapp-float" data-wa="hola" href="#" aria-label="Abrir WhatsApp para pedir">💬</a>
+
+  <div class="cart-overlay" data-close-cart></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Tu pedido">
+    <div class="cart-head">
+      <h2>Tu pedido 👽</h2>
+      <button class="icon-btn" data-close-cart type="button" aria-label="Cerrar carrito">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-suggest" id="cartSuggest" hidden></div>
+    <div class="cart-form">
+      <label>Tu nombre *
+        <input id="customerName" name="customerName" type="text" maxlength="30" autocomplete="name" placeholder="Nombre para el pedido">
+      </label>
+      <label>Dirección / referencia *
+        <input id="customerAddress" name="customerAddress" type="text" maxlength="80" autocomplete="street-address" placeholder="Calle y número o referencia">
+      </label>
+      <label>Teléfono (opcional)
+        <input id="customerPhone" name="customerPhone" type="tel" inputmode="tel" maxlength="24" autocomplete="tel" placeholder="Tu celular">
+      </label>
+    </div>
+    <div class="cart-foot">
+      <div class="cart-total-row"><span>Productos</span><strong id="cartSubtotal">$ 0</strong></div>
+      <div class="cart-total-row small"><span>Delivery</span><strong id="cartDelivery">A coordinar</strong></div>
+      <div class="cart-total-row final"><span>Total final</span><strong id="cartTotal" aria-live="polite">$ 0</strong></div>
+      <p class="cart-note" id="cartNote">Te confirmamos disponibilidad y pago por WhatsApp antes de preparar el pedido.</p>
+      <p class="point-preview" id="pointPreview">🎮 Este pedido suma 1 punto cuando lo confirmes.</p>
+      <button class="btn btn-primary btn-block" id="checkoutBtn" type="button" disabled>Finalizar por WhatsApp 💬</button>
+      <div class="award-strip" id="awardStrip" hidden>
+        <div><strong id="awardCode">FACU-XXXX</strong><small id="awardHint">Abrimos WhatsApp. Cuando envíes el pedido, confirmá para sumar tu punto.</small></div>
+        <button class="btn btn-primary" id="awardBtn" type="button">Ya lo envié, sumar punto</button>
+      </div>
+      <button class="clear-btn" id="clearCart" type="button">Vaciar carrito</button>
+    </div>
+  </aside>
+
+  <div class="mobile-bar">
+    <div><small>Tu pedido</small><strong id="mobileCartTotal">$ 0</strong></div>
+    <button class="btn btn-primary" data-open-cart type="button">Ver carrito <span id="mobileCartCount">0</span></button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="confetti" id="confetti" aria-hidden="true"></div>
+</body>
+</html>

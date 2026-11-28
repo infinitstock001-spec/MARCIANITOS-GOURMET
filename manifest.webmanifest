@@ -1,0 +1,13 @@
+{
+  "name": "Marcianitos Gourmet",
+  "short_name": "Marcianitos",
+  "description": "Frappés y marcianitos gourmet hechos con amor. Pedí por WhatsApp y sumá 1 punto por compra.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0618",
+  "theme_color": "#0a0618",
+  "lang": "es-AR",
+  "icons": [
+    { "src": "imagenes/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
