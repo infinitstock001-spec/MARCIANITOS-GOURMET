@@ -83,15 +83,16 @@ window.STORE_CONFIG = {
     { id: "licuado-cafe",         category: "licuados", name: "Café",          description: "Café frappé, bien frío y cremoso.",                  price: 2800, emoji: "☕", accent: "violet", badge: "NUEVO ☕", badgeTone: "new", featured: true, image: "imagenes/licuado-cafe.svg" },
 
     /* ---- MARCIANITOS CREMOSOS: $1.500 ---- */
-    { id: "marcianito-crema-oreo", category: "marcianitos", line: "crema", name: "Marcianito crema Oreo",                     description: "Oreo con pedacitos de galleta.",          price: 1500, emoji: "🛸", accent: "lime",   badge: "Crema" },
-    { id: "marcianito-crema-ddl",  category: "marcianitos", line: "crema", name: "Marcianito crema dulce de leche con banana", description: "Dulce de leche con banana, combo perfecto.", price: 1500, emoji: "🍌", accent: "violet", badge: "Crema" },
+    { id: "marcianito-crema-oreo", category: "marcianitos", line: "crema", name: "Marcianito crema Oreo", description: "Oreo con pedacitos de galleta.", price: 1500, emoji: "🛸", accent: "lime", badge: "Crema" },
+    { id: "marcianito-crema-ddl", category: "marcianitos", line: "crema", name: "Marcianito crema dulce de leche con banana", description: "Dulce de leche con banana, combo perfecto.", price: 1500, emoji: "🍌", accent: "violet", badge: "Crema" },
     // Antes era de agua: ahora pasó a la línea cremosa de $1.500.
-    { id: "marcianito-agua-mantecol", category: "marcianitos", line: "crema", name: "Mantecol",            description: "Maní y dulce, ahora bien cremoso.", price: 1500, emoji: "🥜", accent: "violet", badge: "AHORA CREMOSO", badgeTone: "new" },
-    // Antes era de agua: ahora es cremoso con chocolate y se llama UVA CON CHOCOLATE.
-    { id: "marcianito-agua-uva", category: "marcianitos", line: "crema", name: "UVA CON CHOCOLATE", description: "Uva bañada en chocolate cremoso.", price: 1500, emoji: "🍇", accent: "violet", badge: "AHORA CREMOSO", badgeTone: "new", image: "imagenes/Marcianitos-Gourmet-licuados-frappes.png" }
+    { id: "marcianito-agua-mantecol", category: "marcianitos", line: "crema", name: "Mantecol", description: "Maní y dulce, ahora bien cremoso.", price: 1500, emoji: "🥜", accent: "violet", badge: "AHORA CREMOSO", badgeTone: "new" },
+    // UVA CON CHOCOLATE: foto de Heladitos sabor uva.
+    { id: "marcianito-agua-uva", category: "marcianitos", line: "crema", name: "UVA CON CHOCOLATE", description: "Uva bañada en chocolate cremoso.", price: 1500, emoji: "🍇", accent: "violet", badge: "AHORA CREMOSO", badgeTone: "new", image: "imagenes/1FDD3891-27B9-4711-9169-0BBC662F65B2.png" },
+
     /* ---- MARCIANITOS DE AGUA: $1.000 ---- */
-    { id: "marcianito-agua-limon",    category: "marcianitos", line: "agua", name: "Marcianito agua limón",    description: "Ligero y refrescante.",       price: 1000, emoji: "🍋", accent: "lime", badge: "Agua" },
-    { id: "marcianito-agua-galactico",category: "marcianitos", line: "agua", name: "Marcianito agua galáctico",description: "El favorito de la nave.",     price: 1000, emoji: "🌌", accent: "sky",  badge: "Agua" },
+    { id: "marcianito-agua-limon", category: "marcianitos", line: "agua", name: "Marcianito agua limón", description: "Ligero y refrescante.", price: 1000, emoji: "🍋", accent: "lime", badge: "Agua" },
+    { id: "marcianito-agua-galactico", category: "marcianitos", line: "agua", name: "Marcianito agua galáctico", description: "El favorito de la nave.", price: 1000, emoji: "🌌", accent: "sky", badge: "Agua" },
     { id: "marcianito-agua-frutilla", category: "marcianitos", line: "agua", name: "Marcianito agua frutilla", description: "Clásico que siempre vuelve.", price: 1000, emoji: "🍓", accent: "pink", badge: "Agua" }
   ]
 };
